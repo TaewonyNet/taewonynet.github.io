@@ -119,9 +119,9 @@ comments:
   # Giscus options › https://giscus.app
   giscus:
     repo: "TaewonyNet/taewonynet.github.io" # <gh-username>/<repo>
-    repo_id: "MDEwOlJlcG9zaXRvcnkzMDk3MTgyOTU="
+    repo_id: "R_kgDOWbxpfw"
     category: "Comments"
-    category_id: "DIC_kwDOEnXtF84CjQ08"
+    category_id: "DIC_kwDOWbxpf84DOAI4"
     mapping: # optional, default to 'pathname'
     strict: # optional, default to '0'
     input_position: # optional, default to 'bottom'
